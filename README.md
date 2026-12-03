@@ -80,11 +80,11 @@ flowchart LR
 **Latest notes**
 
 <!-- recent_posts starts -->
+- [GLM-5.3 在 Workers AI 上的 KV cache 外洩](https://www.kbwen.com/glm-5-3-workers-ai-kv-cache-exposure/) — 2026-12-03
+- [The Workers AI GLM-5.3 KV cache exposure](https://www.kbwen.com/workers-ai-glm-5-3-kv-cache-exposure/) — 2026-12-03
 - [llama.cpp 升到 1.0.0，哪些用法會受影響？](https://www.kbwen.com/llama-cpp-1-0-public-c-api/) — 2026-11-25
 - [Which coding-agent tools run inside an external sandbox?](https://www.kbwen.com/external-sandboxes-coding-agents/) — 2026-11-25
 - [Claude Fable 5.2 擋下的請求，會由哪個模型回答？](https://www.kbwen.com/claude-fable-5-2-blocked-request-fallback/) — 2026-11-25
-- [Cost per task for Muse Ember and Claude Haiku 5.5](https://www.kbwen.com/muse-ember-haiku-5-5-cost-per-task/) — 2026-11-25
-- [How FlashAttention computes softmax one block at a time](https://www.kbwen.com/flashattention-online-softmax-tiling/) — 2026-11-06
 <!-- recent_posts ends -->
 
 </td>
