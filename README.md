@@ -67,11 +67,11 @@ flowchart LR
 **Latest releases**
 
 <!-- recent_releases starts -->
+- [agentic-os v1.8.41](https://github.com/KbWen/agentic-os/releases/tag/v1.8.41) — 2026-12-13
 - [agent-virtual-office v1.7.2](https://github.com/KbWen/agent-virtual-office/releases/tag/v1.7.2) — 2026-12-04
 - [chartsnap v1.15.0](https://github.com/KbWen/chartsnap/releases/tag/v1.15.0) — 2026-12-04
 - [agentic-os v1.8.40](https://github.com/KbWen/agentic-os/releases/tag/v1.8.40) — 2026-11-28
 - [security-tools v1.3.3](https://github.com/KbWen/security-tools/releases/tag/v1.3.3) — 2026-11-26
-- [chartsnap v1.14.1](https://github.com/KbWen/chartsnap/releases/tag/v1.14.1) — 2026-11-26
 <!-- recent_releases ends -->
 
 </td>
